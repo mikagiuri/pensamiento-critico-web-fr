@@ -1391,7 +1391,7 @@ const QUIZZES = {
     "fb": "Le besoin regarde ce que tu gagnes à le croire. Les autres questions sont celles des preuves, de la source et de l'intérêt, et de la liberté."
    },
    {
-    "q": "Un article cite une équipe d'épidémiologistes pour défendre qu'un vaccin fonctionne. Pourquoi ce n'est PAS un sophisme d'appel à l'autorité ?",
+    "q": "Un article cite une équipe d'épidémiologistes pour soutenir qu'un vaccin fonctionne. Pourquoi ce n'est PAS un sophisme d'appel à l'autorité ?",
     "o": [
      "Parce que citer des expertes dans leur propre domaine, qui s'appuient sur des preuves, est une bonne raison.",
      "Parce que les épidémiologistes sont célèbres et passent beaucoup à la télé.",
@@ -3534,7 +3534,7 @@ const QUIZZES = {
     "fb": "La solidarité, c'est aider les autres et ressentir leurs problèmes comme les siens : il y a de l'entraide."
    },
    {
-    "q": "En cours de Valeurs, une équipe défend qu'il y ait un uniforme au collège, une autre défend le contraire et une troisième anime et tire des conclusions. Quelle technique est-ce ?",
+    "q": "En cours de Valeurs, une équipe soutient qu'il faut un uniforme au collège, une autre défend le contraire et une troisième anime et tire des conclusions. Quelle technique est-ce ?",
     "o": [
      "Groupe nominal",
      "Boule de neige",

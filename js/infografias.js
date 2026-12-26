@@ -106,7 +106,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-publicidad": {
   "subject": "ipc",
@@ -204,7 +204,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-argumentar": {
   "subject": "ipc",
@@ -289,7 +289,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-consumo": {
   "subject": "ipc",
@@ -381,7 +381,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-pensar": {
   "subject": "ipc",
@@ -469,7 +469,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-tecnologia": {
   "subject": "ipc",
@@ -567,7 +567,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-medios": {
   "subject": "ipc",
@@ -652,7 +652,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-sesgos": {
   "subject": "ipc",
@@ -740,7 +740,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-dialogo": {
   "subject": "ipc",
@@ -830,7 +830,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-genero": {
   "subject": "ipc",
@@ -931,7 +931,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO · D'après S. Federici, « Caliban et la sorcière »"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO · D'après S. Federici, « Caliban et la sorcière »"
  },
  "ipc-fastfashion": {
   "subject": "ipc",
@@ -1037,7 +1037,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  },
  "ipc-emociones": {
   "subject": "ipc",
@@ -1126,6 +1126,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Pensée critique 2e ESO"
+  "foot": "SALLE DE PHILOSOPHIE · Pensée critique 2e ESO"
  }
 };

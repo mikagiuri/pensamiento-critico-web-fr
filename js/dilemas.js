@@ -208,12 +208,12 @@ const DILEMAS = [
   "a": "Tenir sa promesse et ne rien dire.",
   "b": "Le dire à un adulte (sa famille, la professeure principale), même si son amie se fâche.",
   "otra": "Parler d'abord avec son amie, lui dire qu'elle a peur et lui donner un délai pour arrêter ou le raconter elle-même.",
-  "enjuego": "La loyauté et les promesses face à la responsabilité et au soin de l'autre personne. Qu'est-ce qu'être une bonne amie ?",
+  "enjuego": "La loyauté et les promesses face au soin de l'autre personne. Qu'est-ce qu'être une bonne amie ? Quand quelqu'un est en danger, en parler à un adulte de confiance, ce n'est pas trahir : c'est prendre soin de lui.",
   "preguntas": [
    "Faut-il tenir toutes les promesses ? Y a-t-il des promesses que nous ne devrions jamais faire ?",
    "Si la fille le raconte et que son amie ne lui parle plus, a-t-elle fait quelque chose de mal ?"
   ],
-  "ysi": "Et si le secret n'était pas le toit, mais qu'un inconnu d'internet, majeur, demandait des photos à son amie en lui disant de ne le dire à personne ? L'urgence change-t-elle ? La réponse change-t-elle ?"
+  "ysi": "Et si la fille n'ose pas en parler toute seule ? Avec qui pourrait-elle y aller, et comment le dire pour que son amie ne le vive pas comme une trahison ?"
  },
  {
   "grupo": "dia",
