@@ -3,7 +3,7 @@ const MAPS = {
  "map-ipc-critico": {
   "subject": "ipc",
   "tema": "Pensée critique · 2e ESO",
-  "title": "Pensée critique : la carte du cours",
+  "title": "Pensée critique : la carte",
   "md": "# Pensée critique\n## Penser par soi-même\n- **Philosophie** : se poser des **questions** et chercher le fondement\n- **La réflexion** : ne rien tenir pour acquis\n- **Le dialogue philosophique** : penser **avec** les autres, pas contre eux\n## Argumenter\n- **Prémisses** → **conclusion**, reliées par une bonne **inférence**\n- Bon argument : prémisses **vraies** + conclusion qui **découle** d'elles\n- Opinion ≠ argument : il faut donner des **raisons**\n### Sophismes (pièges du raisonnement)\n- **Ad hominem** — attaquer la personne, pas l'idée\n- **Homme de paille** — déformer ce que dit l'autre\n- **Ad populum** — « tout le monde le dit, donc c'est vrai »\n- **Autorité** — « un people / un influenceur l'a dit »\n- **Fausse cause** — « c'est arrivé après, donc ça l'a causé »\n- **Faux dilemme** — ne présenter que deux options\n- **Peur et pitié** — des émotions au lieu de raisons\n## Médias et manipulation\n- **Infox et fake news** : des mensonges qui ressemblent à de l'information\n- **Vérifier** : source, preuves, recoupement\n### Publicité\n- Elle vend des **émotions** et une **identité**, pas des produits\n- **FOMO**, idéalisation, influenceurs, répétition\n- Langage **pseudoscientifique**, hyperbole, fausse comparaison\n## Consommation et bonheur\n- **Société de consommation** : acheter sans fin, obsolescence\n- **Besoin vs désir** · **Avoir vs être**\n- Acheter **nous rend-il heureux** ?\n## Projets\n- Écrire une **fausse information** avec des sophismes (et les repérer)\n- **BD** et **court métrage**"
  },
  "map-ipc-falacias": {

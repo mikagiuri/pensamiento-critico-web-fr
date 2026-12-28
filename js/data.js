@@ -1,66 +1,11 @@
 // Generado por web_i18n/i18n_rebuild.js (fr) a partir de web/js/data.js. No editar a mano: editar la memoria tm/fr.json y regenerar.
-const WEEK = [
- [
-  "8:00",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "8:55",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "9:50",
-  "",
-  "",
-  "",
-  "",
-  [
-   "ipc",
-   "Pensée critique · S2"
-  ]
- ],
- [
-  "11:15",
-  "",
-  "",
-  "",
-  [
-   "ipc",
-   "Pensée critique · S1"
-  ],
-  ""
- ],
- [
-  "12:10",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "13:05",
-  "",
-  "",
-  "",
-  "",
-  ""
- ]
-];
+const WEEK = [];
 const SUBJECTS = {
  "ipc": {
   "name": "Esprit critique",
-  "kick": "2e ESO · Début d'année",
+  "kick": "2e ESO",
   "color": "var(--ipc)",
-  "intro": "Poser les bases des concepts du cours (opinion, question et types de questions, argumentation, débat, dialogue, critique, critère, autonomie, conflit, négociation) et faire l'évaluation initiale.",
+  "intro": "Apprends à donner des raisons, à repérer les pièges et à penser par toi-même : questions, opinions, arguments, débat, dialogue, critère, autonomie, conflit et négociation.",
   "mats": [],
   "tools": [
    [
