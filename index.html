@@ -48,7 +48,7 @@
         <div class="navmenu">
           <button data-view="teoria">Théorie</button>
           <button data-view="cuentos">Histoires</button>
-          <button data-view="tarjetas">Cartes</button>
+          <button data-view="tarjetas">Cartes mémo</button>
           <button data-view="retos">Défis</button>
           <button data-view="parejas">Paires</button>
           <button data-view="diccionario">Dictionnaire</button>
@@ -325,22 +325,22 @@
   <!-- TARJETAS -->
   <section class="view" id="tarjetas">
     <p class="eyebrow">Outil</p>
-    <h1 class="title">Cartes</h1>
+    <h1 class="title">Cartes mémo</h1>
     <p class="lead">Révision par cartes : clique sur la carte (ou sur la barre d’espace) pour la retourner. Marque celles que tu maîtrises déjà ; ta progression est enregistrée dans ce navigateur.</p>
     <div class="filterbar" id="deckfilter" role="group" aria-label="Filtrer les jeux de cartes"></div>
     <div class="chips" id="deckchips" role="group" aria-label="Choisir un jeu de cartes"></div>
     <div class="fc-stage">
       <div class="fc-meta"><span id="deckname"></span><span class="count" id="fccount"></span></div>
-      <button class="card" id="card" aria-label="Carte : clique pour la retourner">
+      <button class="card" id="card" aria-label="Carte mémo : clique pour la retourner">
         <div class="card-inner" id="cardinner">
           <div class="face front">
-            <span class="side">Anverso</span>
+            <span class="side">Recto</span>
             <div class="emoji" id="fcemoji" aria-hidden="true"></div>
             <div class="front-t" id="fcfront"></div>
             <div class="hint">Clique pour voir la réponse</div>
           </div>
           <div class="face back">
-            <span class="side">Reverso</span>
+            <span class="side">Verso</span>
             <div class="back-t" id="fcback"></div>
           </div>
         </div>

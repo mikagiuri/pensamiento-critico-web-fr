@@ -3244,7 +3244,7 @@ const QUIZZES = {
   ]
  },
  "ipc-grupo-banco": {
-  "name": "Sommes-nous un groupe ou un tas ? La cohésion",
+  "name": "Sommes-nous un groupe ou un attroupement ? La cohésion",
   "subject": "ipc",
   "items": [
    {
@@ -3252,11 +3252,11 @@ const QUIZZES = {
     "o": [
      "un groupe, parce qu'elles partagent le même endroit et la même attente",
      "un groupe peu uni, parce qu'elles ne se parlent presque pas",
-     "un tas, parce qu'elles ne se connaissent pas et n'ont pas d'objectif commun",
-     "un tas, parce qu'elles sont trop nombreuses pour former un groupe"
+     "un attroupement, parce qu'elles ne se connaissent pas et n'ont pas d'objectif commun",
+     "un attroupement, parce qu'elles sont trop nombreuses pour former un groupe"
     ],
     "a": 2,
-    "fb": "C'est un tas : elles ne se connaissent pas, ne partagent pas d'objectif et, quand le bus arrive, chacune repart de son côté."
+    "fb": "C'est un attroupement : elles ne se connaissent pas, ne partagent pas d'objectif et, quand le bus arrive, chacune repart de son côté."
    },
    {
     "q": "Qu'est-ce que la cohésion d'un groupe ?",
@@ -3402,7 +3402,7 @@ const QUIZZES = {
     "fb": "Dans les deux colonnes, on note pour chaque proposition ses avantages et les conséquences que nous ne voulons pas."
    },
    {
-    "q": "Laquelle de ces choses est propre à un groupe et non à un tas de gens ?",
+    "q": "Laquelle de ces choses est propre à un groupe et non à un simple attroupement ?",
     "o": [
      "Être au même endroit à la même heure pendant un moment",
      "Être beaucoup de personnes d'âges et de lieux très différents",
