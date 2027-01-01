@@ -49,57 +49,68 @@ const DECKS = {
    [
     "💬",
     "Opinion",
-    "Ce que quelqu'un pense de quelque chose. Elle a plus de valeur quand elle s'appuie sur des raisons et pas seulement sur des goûts."
+    "Ce que quelqu'un pense de quelque chose. Elle a plus de valeur quand elle s'appuie sur des raisons et pas seulement sur des goûts.",
+    "#z1pt"
    ],
    [
     "🧩",
     "Argument",
-    "Une affirmation (conclusion) défendue par des raisons (prémisses)."
+    "Une affirmation (conclusion) défendue par des raisons (prémisses).",
+    "#aabf"
    ],
    [
     "❓",
     "Question",
-    "L'outil de la pensée : elle ouvre la recherche au lieu de la fermer."
+    "L'outil de la pensée : elle ouvre la recherche au lieu de la fermer.",
+    "#hyc3"
    ],
    [
     "🗣️",
     "Débat",
-    "Confronter des positions avec des arguments pour défendre une idée."
+    "Confronter des positions avec des arguments pour défendre une idée.",
+    "#dk1s"
    ],
    [
     "🤝",
     "Dialogue",
-    "Penser ensemble pour se rapprocher de la vérité, et non pour « gagner »."
+    "Penser ensemble pour se rapprocher de la vérité, et non pour « gagner ».",
+    "#y3uq"
    ],
    [
     "🔍",
     "Esprit critique",
-    "Examiner les idées (les siennes et celles des autres) avant de les accepter, en cherchant des raisons et des preuves."
+    "Examiner les idées (les siennes et celles des autres) avant de les accepter, en cherchant des raisons et des preuves.",
+    "#6wth"
    ],
    [
     "📏",
     "Critère",
-    "La raison ou la règle sur laquelle je fonde un jugement ou une décision."
+    "La raison ou la règle sur laquelle je fonde un jugement ou une décision.",
+    "#r00e"
    ],
    [
     "🧭",
     "Autonomie",
-    "Penser et décider par soi-même, avec son propre jugement, plutôt que de suivre la masse."
+    "Penser et décider par soi-même, avec son propre jugement, plutôt que de suivre la masse.",
+    "#8bre"
    ],
    [
     "🕊️",
     "Principe de charité",
-    "Interpréter la position de l'autre dans sa version la plus forte avant de la critiquer."
+    "Interpréter la position de l'autre dans sa version la plus forte avant de la critiquer.",
+    "#5dq5"
    ],
    [
     "⚔️",
     "Conflit",
-    "Choc d'intérêts ou d'idées ; il peut se résoudre par le dialogue et la négociation."
+    "Choc d'intérêts ou d'idées ; il peut se résoudre par le dialogue et la négociation.",
+    "#0m80"
    ],
    [
     "🤲",
     "Négociation",
-    "Chercher un accord dans lequel chaque partie cède quelque chose pour gagner quelque chose."
+    "Chercher un accord dans lequel chaque partie cède quelque chose pour gagner quelque chose.",
+    "#hoqw"
    ]
   ]
  },
@@ -110,52 +121,62 @@ const DECKS = {
    [
     "🙅",
     "Ad hominem",
-    "Attaquer la personne au lieu de son argument : « Qu'est-ce que tu as à dire, toi qui arrives en retard tous les jours ? »"
+    "Attaquer la personne au lieu de son argument : « Qu'est-ce que tu as à dire, toi qui arrives en retard tous les jours ? »",
+    "#6h1l"
    ],
    [
     "🥊",
     "Homme de paille",
-    "Déformer ce que dit l'autre pour réfuter une version plus facile à renverser."
+    "Déformer ce que dit l'autre pour réfuter une version plus facile à renverser.",
+    "#36eh"
    ],
    [
     "🚪",
     "Faux dilemme",
-    "Ne présenter que deux options alors qu'il y en a plus : « Soit tu es avec moi, soit tu es contre moi »."
+    "Ne présenter que deux options alors qu'il y en a plus : « Soit tu es avec moi, soit tu es contre moi ».",
+    "#389c"
    ],
    [
     "👥",
     "Ad populum",
-    "« Tout le monde le fait, donc c'est bien. » Que beaucoup de gens le fassent ne le rend pas vrai."
+    "« Tout le monde le fait, donc c'est bien. » Que beaucoup de gens le fassent ne le rend pas vrai.",
+    "#jbgs"
    ],
    [
     "🎓",
     "Appel à l'autorité",
-    "« C'est une personne célèbre qui le dit, ce doit être vrai. » Citer quelqu'un qui n'est pas expert du sujet."
+    "« C'est une personne célèbre qui le dit, ce doit être vrai. » Citer quelqu'un qui n'est pas expert du sujet.",
+    "#a7va"
    ],
    [
     "🔗",
     "Fausse cause (post hoc)",
-    "Croire que si une chose est arrivée après, c'est à cause de la première : « J'ai réussi avec ces chaussettes »."
+    "Croire que si une chose est arrivée après, c'est à cause de la première : « J'ai réussi avec ces chaussettes ».",
+    "#mca2"
    ],
    [
     "😱",
     "Appel à la peur",
-    "Convaincre en faisant peur avec des conséquences terribles dont on ne donne aucune preuve."
+    "Convaincre en faisant peur avec des conséquences terribles dont on ne donne aucune preuve.",
+    "#1mpq"
    ],
    [
     "😢",
     "Appel à la compassion",
-    "Faire pitié au lieu de donner des raisons."
+    "Faire pitié au lieu de donner des raisons.",
+    "#blia"
    ],
    [
     "🎲",
     "Généralisation hâtive",
-    "Tirer une règle générale de très peu de cas : « J'y suis allé deux fois et c'est toujours plein »."
+    "Tirer une règle générale de très peu de cas : « J'y suis allé deux fois et c'est toujours plein ».",
+    "#2src"
    ],
    [
     "⏳",
     "Appel à la tradition",
-    "« On a toujours fait comme ça », comme si cela suffisait à le justifier."
+    "« On a toujours fait comme ça », comme si cela suffisait à le justifier.",
+    "#lx2a"
    ]
   ]
  },
@@ -166,37 +187,44 @@ const DECKS = {
    [
     "🧲",
     "Biais de confirmation",
-    "Chercher et croire seulement ce qui confirme ce que je pense déjà, en ignorant le reste."
+    "Chercher et croire seulement ce qui confirme ce que je pense déjà, en ignorant le reste.",
+    "#fu5j"
    ],
    [
     "⚓",
     "Ancrage",
-    "Rester collé à la première donnée reçue au moment de juger (le premier prix, le premier chiffre)."
+    "Rester collé à la première donnée reçue au moment de juger (le premier prix, le premier chiffre).",
+    "#5wfd"
    ],
    [
     "📺",
     "Disponibilité",
-    "Croire qu'une chose est plus probable simplement parce que je m'en souviens facilement (elle revient souvent dans les actualités)."
+    "Croire qu'une chose est plus probable simplement parce que je m'en souviens facilement (elle revient souvent dans les actualités).",
+    "#r1hi"
    ],
    [
     "🐑",
     "Effet d'entraînement (effet bandwagon)",
-    "Penser ou opiner comme le groupe pour ne pas rester à l'écart."
+    "Penser ou opiner comme le groupe pour ne pas rester à l'écart.",
+    "#9h2d"
    ],
    [
     "✨",
     "Effet de halo",
-    "Si quelqu'un me plaît ou me semble attirant, je trouve bonnes toutes ses idées."
+    "Si quelqu'un me plaît ou me semble attirant, je trouve bonnes toutes ses idées.",
+    "#xyi7"
    ],
    [
     "⏰",
     "FOMO",
-    "Peur de rater quelque chose ; elle pousse à décider sur un coup de tête pour ne pas rester en arrière."
+    "Peur de rater quelque chose ; elle pousse à décider sur un coup de tête pour ne pas rester en arrière.",
+    "#uwpi"
    ],
    [
     "🔀",
     "Biais ≠ sophisme",
-    "Le sophisme est une erreur dans l'argument ; le biais est un raccourci mental qui fausse notre façon de penser."
+    "Le sophisme est une erreur dans l'argument ; le biais est un raccourci mental qui fausse notre façon de penser.",
+    "#e9xh"
    ]
   ]
  },
@@ -207,42 +235,50 @@ const DECKS = {
    [
     "🌟",
     "Témoignage / influenceur",
-    "Une personne célèbre recommande le produit pour que tu lui fasses confiance."
+    "Une personne célèbre recommande le produit pour que tu lui fasses confiance.",
+    "#n67i"
    ],
    [
     "👥",
     "Tout le monde l'a (bandwagon)",
-    "« Rejoins les millions de personnes qui l'utilisent déjà »."
+    "« Rejoins les millions de personnes qui l'utilisent déjà ».",
+    "#at1u"
    ],
    [
     "⏳",
     "Rareté et urgence",
-    "« Aujourd'hui seulement », « derniers exemplaires » : ils te pressent de décider sans réfléchir."
+    "« Aujourd'hui seulement », « derniers exemplaires » : ils te pressent de décider sans réfléchir.",
+    "#6ywk"
    ],
    [
     "🌈",
     "Publicité aspirationnelle",
-    "Elle ne vend pas le produit, mais la vie heureuse et admirée qu'il promet."
+    "Elle ne vend pas le produit, mais la vie heureuse et admirée qu'il promet.",
+    "#hrn2"
    ],
    [
     "😂",
     "Humour et émotion",
-    "Elle te fait rire ou t'émeut pour que tu associes cette sensation à la marque."
+    "Elle te fait rire ou t'émeut pour que tu associes cette sensation à la marque.",
+    "#2ztl"
    ],
    [
     "🎯",
     "Clickbait",
-    "Titre exagéré qui promet plus qu'il ne donne, pour que tu cliques."
+    "Titre exagéré qui promet plus qu'il ne donne, pour que tu cliques.",
+    "#otun"
    ],
    [
     "✅",
     "Recouper les sources",
-    "Avant de croire ou de partager : qui le dit ? avec quelles preuves ? d'autres le confirment-ils ?"
+    "Avant de croire ou de partager : qui le dit ? avec quelles preuves ? d'autres le confirment-ils ?",
+    "#kc7q"
    ],
    [
     "🧠",
     "Éducation aux médias",
-    "Savoir lire les médias de façon critique : distinguer information, opinion et publicité."
+    "Savoir lire les médias de façon critique : distinguer information, opinion et publicité.",
+    "#3ttw"
    ]
   ]
  },
@@ -253,42 +289,50 @@ const DECKS = {
    [
     "👣",
     "Empreinte écologique",
-    "Terres et mers productives nécessaires pour produire ce que nous consommons et absorber nos déchets. Elle se mesure en hectares globaux."
+    "Terres et mers productives nécessaires pour produire ce que nous consommons et absorber nos déchets. Elle se mesure en hectares globaux.",
+    "#7ze0"
    ],
    [
     "🌱",
     "Biocapacité",
-    "Ce que la nature peut régénérer en un an : forêts, pêche, récoltes, sols."
+    "Ce que la nature peut régénérer en un an : forêts, pêche, récoltes, sols.",
+    "#rpb7"
    ],
    [
     "🌍",
     "Combien de planètes ?",
-    "L'humanité consomme comme si elle disposait d'environ 1,7 planète. Si tout le monde vivait comme en Espagne, il en faudrait plus de deux."
+    "L'humanité consomme comme si elle disposait d'environ 1,7 planète. Si tout le monde vivait comme en Espagne, il en faudrait plus de deux.",
+    "#tb3a"
    ],
    [
     "📅",
     "Jour du dépassement",
-    "Date à laquelle nous avons déjà dépensé ce que la planète régénère en toute une année. Ces dernières années, fin juillet ou début août."
+    "Date à laquelle nous avons déjà dépensé ce que la planète régénère en toute une année. Ces dernières années, fin juillet ou début août.",
+    "#zpui"
    ],
    [
     "🏭",
     "Empreinte carbone",
-    "Le CO₂ que nous émettons avec l'énergie, les transports et ce que nous achetons. C'est la plus grande partie de l'empreinte des pays riches."
+    "Le CO₂ que nous émettons avec l'énergie, les transports et ce que nous achetons. C'est la plus grande partie de l'empreinte des pays riches.",
+    "#ay8l"
    ],
    [
     "⚖️",
     "Justice environnementale",
-    "Ceux qui consomment le plus ne sont pas ceux qui souffrent le plus des conséquences : sécheresses et inondations frappent davantage les pauvres."
+    "Ceux qui consomment le plus ne sont pas ceux qui souffrent le plus des conséquences : sécheresses et inondations frappent davantage les pauvres.",
+    "#4y04"
    ],
    [
     "♻️",
     "Réduire, réutiliser, recycler",
-    "Dans cet ordre : le mieux est de ne pas produire le déchet ; recycler est le dernier recours."
+    "Dans cet ordre : le mieux est de ne pas produire le déchet ; recycler est le dernier recours.",
+    "#3b5f"
    ],
    [
     "🎭",
     "Greenwashing",
-    "Publicité qui peint en « vert » quelque chose qui ne l'est pas. Question : qu'est-ce qui change vraiment dans ce que fait l'entreprise ?"
+    "Publicité qui peint en « vert » quelque chose qui ne l'est pas. Question : qu'est-ce qui change vraiment dans ce que fait l'entreprise ?",
+    "#krit"
    ]
   ]
  },
@@ -299,62 +343,74 @@ const DECKS = {
    [
     "🔍",
     "Stéréotype ou donnée ?",
-    "Une donnée peut se vérifier et parle de faits (« 30 % des… »). Un stéréotype met tout un groupe dans le même sac (« tous les X sont… »)."
+    "Une donnée peut se vérifier et parle de faits (« 30 % des… »). Un stéréotype met tout un groupe dans le même sac (« tous les X sont… »).",
+    "#2vq9"
    ],
    [
     "🌍",
     "Racisme",
-    "Juger ou traiter moins bien quelqu'un à cause de sa couleur de peau ou de son origine ethnique, comme si cela disait quelque chose de sa personnalité."
+    "Juger ou traiter moins bien quelqu'un à cause de sa couleur de peau ou de son origine ethnique, comme si cela disait quelque chose de sa personnalité.",
+    "#yvx9"
    ],
    [
     "🧳",
     "Xénophobie",
-    "Rejet des personnes venues d'autres pays : on les voit comme une menace ou un fardeau sans les connaître."
+    "Rejet des personnes venues d'autres pays : on les voit comme une menace ou un fardeau sans les connaître.",
+    "#kve6"
    ],
    [
     "🪙",
     "Aporophobie",
-    "Rejet des personnes pauvres (mot de la philosophe Adela Cortina). Le touriste riche est bien accueilli ; le pauvre, non."
+    "Rejet des personnes pauvres (mot de la philosophe Adela Cortina). Le touriste riche est bien accueilli ; le pauvre, non.",
+    "#bg97"
    ],
    [
     "♀️",
     "Machisme et sexisme",
-    "Croire qu'un genre vaut plus ou sert à certaines choses et pas à d'autres (« c'est un truc de filles », « les garçons ne pleurent pas »)."
+    "Croire qu'un genre vaut plus ou sert à certaines choses et pas à d'autres (« c'est un truc de filles », « les garçons ne pleurent pas »).",
+    "#94oz"
    ],
    [
     "🏳️‍🌈",
     "LGBTphobie",
-    "Rejet ou moquerie envers des personnes à cause de leur orientation sexuelle ou de leur identité de genre."
+    "Rejet ou moquerie envers des personnes à cause de leur orientation sexuelle ou de leur identité de genre.",
+    "#ki5y"
    ],
    [
     "👵",
     "Âgisme",
-    "Préjugés liés à l'âge : « les personnes âgées ne comprennent rien », « les jeunes ne savent rien »."
+    "Préjugés liés à l'âge : « les personnes âgées ne comprennent rien », « les jeunes ne savent rien ».",
+    "#nsmx"
    ],
    [
     "♿",
     "Validisme",
-    "Traiter les personnes en situation de handicap comme si elles étaient moins capables en tout, ou seulement comme objet de pitié."
+    "Traiter les personnes en situation de handicap comme si elles étaient moins capables en tout, ou seulement comme objet de pitié.",
+    "#3i2a"
    ],
    [
     "🕊️",
     "Préjugé religieux",
-    "Idées négatives sur quelqu'un à cause de sa religion ou parce qu'il n'en a aucune."
+    "Idées négatives sur quelqu'un à cause de sa religion ou parce qu'il n'en a aucune.",
+    "#tjvy"
    ],
    [
     "👀",
     "Selon l'apparence",
-    "Juger sur le corps, le poids, les vêtements ou le visage. Les moqueries sur le poids sont l'une des formes de harcèlement les plus fréquentes."
+    "Juger sur le corps, le poids, les vêtements ou le visage. Les moqueries sur le poids sont l'une des formes de harcèlement les plus fréquentes.",
+    "#8mwm"
    ],
    [
     "🧠",
     "Stigmatisation de la santé mentale",
-    "Croire qu'une personne qui a un problème de santé mentale est dangereuse, paresseuse ou « se l'invente ». La stigmatisation fait qu'on ne demande pas d'aide."
+    "Croire qu'une personne qui a un problème de santé mentale est dangereuse, paresseuse ou « se l'invente ». La stigmatisation fait qu'on ne demande pas d'aide.",
+    "#udgr"
    ],
    [
     "🙋",
     "Que puis-je faire ?",
-    "Demander des données avant de généraliser, connaître la personne avant l'étiquette et ne pas rire de la blague qui humilie."
+    "Demander des données avant de généraliser, connaître la personne avant l'étiquette et ne pas rire de la blague qui humilie.",
+    "#h1wk"
    ]
   ]
  },
@@ -365,62 +421,74 @@ const DECKS = {
    [
     "📅",
     "52 collections par an",
-    "Avant, il y avait environ 4 collections par an ; aujourd'hui, certaines enseignes sortent une microcollection chaque semaine."
+    "Avant, il y avait environ 4 collections par an ; aujourd'hui, certaines enseignes sortent une microcollection chaque semaine.",
+    "#to45"
    ],
    [
     "👕",
     "120 milliards",
-    "Selon le documentaire, plus de 120 milliards de vêtements sont produits chaque année dans le monde."
+    "Selon le documentaire, plus de 120 milliards de vêtements sont produits chaque année dans le monde.",
+    "#opnn"
    ],
    [
     "🏷️",
     "Jamais portés",
-    "Selon une étude de Greenpeace, environ 40 % des vêtements achetés ne sont jamais portés."
+    "Selon une étude de Greenpeace, environ 40 % des vêtements achetés ne sont jamais portés.",
+    "#e2kd"
    ],
    [
     "🎉",
     "Le haut de soirée",
-    "Un vêtement de soirée est porté en moyenne une ou deux fois avant d'être jeté."
+    "Un vêtement de soirée est porté en moyenne une ou deux fois avant d'être jeté.",
+    "#zauk"
    ],
    [
     "🛢️",
     "Des vêtements en pétrole",
-    "Près de 70 % des tissus neufs sont des fibres synthétiques issues du pétrole."
+    "Près de 70 % des tissus neufs sont des fibres synthétiques issues du pétrole.",
+    "#mucy"
    ],
    [
     "♻️",
     "Le mythe du recyclage",
-    "Recycler de vieux vêtements pour en faire des neufs n'existe presque pas : le polyester « recyclé » provient surtout de bouteilles en plastique."
+    "Recycler de vieux vêtements pour en faire des neufs n'existe presque pas : le polyester « recyclé » provient surtout de bouteilles en plastique.",
+    "#mpqq"
    ],
    [
     "🔥",
     "La destination : la Bulgarie",
-    "Beaucoup de vêtements jetés finissent dans des pays pauvres d'Europe de l'Est, où certaines familles les brûlent dans des poêles parce qu'elles ne peuvent pas payer le bois."
+    "Beaucoup de vêtements jetés finissent dans des pays pauvres d'Europe de l'Est, où certaines familles les brûlent dans des poêles parce qu'elles ne peuvent pas payer le bois.",
+    "#o34j"
    ],
    [
     "☠️",
     "Fumée toxique",
-    "Brûler des tissus contenant du plastique dégage des gaz polluants et des dioxines, qui peuvent provoquer des cancers."
+    "Brûler des tissus contenant du plastique dégage des gaz polluants et des dioxines, qui peuvent provoquer des cancers.",
+    "#w8ie"
    ],
    [
     "📱",
     "Influenceurs",
-    "Les réseaux sociaux poussent les tendances sans arrêt et conduisent directement à la boutique en ligne."
+    "Les réseaux sociaux poussent les tendances sans arrêt et conduisent directement à la boutique en ligne.",
+    "#lmqf"
    ],
    [
     "🙂",
     "Le bonheur d'un jour",
-    "La joie d'étrenner un vêtement dure très peu : c'est pourquoi nous rachetons."
+    "La joie d'étrenner un vêtement dure très peu : c'est pourquoi nous rachetons.",
+    "#h1mc"
    ],
    [
     "🔄",
     "Alternatives",
-    "La seconde main, l'échange, le prêt et la réparation des vêtements allongent leur durée de vie."
+    "La seconde main, l'échange, le prêt et la réparation des vêtements allongent leur durée de vie.",
+    "#j2w5"
    ],
    [
     "🌱",
     "Le vêtement le plus durable",
-    "Celui qu'il n'est pas nécessaire de fabriquer. Conclusion du documentaire : la fast fashion ne sera jamais durable."
+    "Celui qu'il n'est pas nécessaire de fabriquer. Conclusion du documentaire : la fast fashion ne sera jamais durable.",
+    "#kvaz"
    ]
   ]
  }
